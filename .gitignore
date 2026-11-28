@@ -1,0 +1,15 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# deepeval local run cache
+.deepeval/
+
+# IDE
+.idea/
+.vscode/
+
+# Secrets
+.env
